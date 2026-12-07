@@ -1,0 +1,15 @@
+name: CI - Train IT TRDP Diagnostics (V-Model C++17 ASan/UBSan + Python E2E)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build & Run C++17 ASan/UBSan Unit Tests + Live UDP TRDP Python E2E
+        run: make CXX=g++ test

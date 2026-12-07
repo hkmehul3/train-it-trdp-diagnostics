@@ -1,0 +1,10 @@
+{
+  "req_id": "REQ-006",
+  "test_id": "TC-006",
+  "udp_port": 62155,
+  "valid_frames_received": 12,
+  "sqlite_rows_persisted": 12,
+  "critical_brake_faults_stored": 3,
+  "corrupt_crc_frames_caught": 1,
+  "sequence_gaps_detected": 0
+}
